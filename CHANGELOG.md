@@ -2,6 +2,18 @@
 
 What changed in Peysaz for the people who use it. Newest first.
 
+## 6.5.0 — 2026-12-03
+
+### Products & pricing
+
+- The product page has a profit tab for managers, with profit made, profit expected until stock runs out, and weekly revenue.
+- The product page is now organized into tabs, and a link can open any tab directly.
+- The product page now opens on an overview of price, stock, weekly sales, where the product is sold, recent stock movements and how it shows in the store.
+
+### Operator tools
+
+- Every date in the panel now shows in the business's own time zone, whatever zone the viewer's device is set to, with an optional hint that says so.
+
 ## 6.3.0 — 2026-11-25
 
 ### Ordering

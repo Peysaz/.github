@@ -25,13 +25,10 @@ hear when it is.
 
 ---
 
-### What's new: 6.12.0 (2026-12-08)
+### What's new: 6.14.0 (2026-12-11)
 
-- Saving customer-level prices keeps fixed-price overrides, and a failed save changes nothing.
-- The products list and each product's overview now show a small price chart and the latest price change, with an up, down or level arrow in green, red or grey.
-- Every home page now shows today's weather card to people allowed to see it, including customers, drivers on a day without deliveries, and staff whose home has nothing else to show yet.
-- The admin home page now shows your own account balance, with a link to your own statement, just as the customer home does.
-- The home page's weather card now has the home's look and is shorter. Its 24-hour strip runs left to right and marks the current hour, and on desktop the card is a wide row under the main block.
-- The payment details button in the top bar now shows its name, and the page for sending notifications is one click away in the top bar on desktop and in the bottom bar on phones.
+- Money between us and a supplier is kept apart from that person's own orders, so one never settles the other.
+- Each shop's data now has its own backup, kept apart from every other shop's.
+- Updating a shop now keeps its database running throughout, and each update is checked healthy before it counts as done.
 
 **[Full changelog →](https://github.com/Peysaz/.github/blob/main/CHANGELOG.md)**

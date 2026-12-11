@@ -2,6 +2,17 @@
 
 What changed in Peysaz for the people who use it. Newest first.
 
+## 6.14.0 — 2026-12-11
+
+### Invoicing & payments
+
+- Money between us and a supplier is kept apart from that person's own orders, so one never settles the other.
+
+### Behind the scenes
+
+- Each shop's data now has its own backup, kept apart from every other shop's.
+- Updating a shop now keeps its database running throughout, and each update is checked healthy before it counts as done.
+
 ## 6.12.0 — 2026-12-08
 
 ### Products & pricing

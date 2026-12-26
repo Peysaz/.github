@@ -2,6 +2,18 @@
 
 What changed in Peysaz for the people who use it. Newest first.
 
+## 6.20.0 — 2026-12-27
+
+### Platform API
+
+- An order request with a wrong value now gets an answer that names the field to correct.
+
+### Operator tools
+
+- An admin can now correct an order's date from the orders list; it asks for the reason and keeps it in the order's history.
+- A red bar shows while your device is offline, and signal bars show how fast the panel is answering while a page loads.
+- The orders list now shows when each order was loaded; the date fills itself in, and an admin can correct it.
+
 ## 6.14.0 — 2026-12-11
 
 ### Invoicing & payments
